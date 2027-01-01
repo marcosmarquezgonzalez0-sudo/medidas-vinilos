@@ -28,3 +28,5 @@ Con medidas exactas: Framework Laptop 12, 13, 13 Pro y 16. Su ancho y su fondo s
 
 Medidas leídas de los CAD de Framework Computer Inc (los del 12 y el 16, con licencia [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)):
 [Laptop 12](https://github.com/FrameworkComputer/Framework-Laptop-12), [Laptop 13](https://github.com/FrameworkComputer/Framework-Laptop-13) y [Laptop 16](https://github.com/FrameworkComputer/Framework-Laptop-16).
+
+Antes de descargar hay que contestar si el portátil tiene lector de huella, altavoces, botón de encendido, muesca u otra pieza. Sin contestar todo y comprobar las medidas, no se puede cortar.
