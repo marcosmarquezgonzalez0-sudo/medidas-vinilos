@@ -9,8 +9,10 @@ Herramienta web para medir portátiles y crear la plantilla de corte de sus vini
 
 ## Archivos
 
-- `index.html`: la herramienta completa, con la foto de ejemplo incluida.
-- `src.html`: el mismo código sin la foto (`__PHOTO__` marca su sitio), más cómodo para editar.
+- `index.html`: la herramienta completa.
+- `src.html`: copia idéntica de `index.html`.
+
+En pantalla, el rojo marca lo que no lleva vinilo y el turquesa (o el color elegido) lo que sí.
 
 ## Dónde funciona
 
