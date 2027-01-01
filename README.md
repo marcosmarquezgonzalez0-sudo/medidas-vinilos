@@ -30,3 +30,5 @@ Medidas leídas de los CAD de Framework Computer Inc (los del 12 y el 16, con li
 [Laptop 12](https://github.com/FrameworkComputer/Framework-Laptop-12), [Laptop 13](https://github.com/FrameworkComputer/Framework-Laptop-13) y [Laptop 16](https://github.com/FrameworkComputer/Framework-Laptop-16).
 
 Antes de descargar hay que contestar si el portátil tiene lector de huella, altavoces, botón de encendido, muesca u otra pieza. Sin contestar todo y comprobar las medidas, no se puede cortar.
+
+Cada hueco se mide por los dos lados (izquierda/derecha y atrás/delante). Si la suma no cuadra con el ancho o el fondo con 0,5 mm de margen, no se puede cortar. Los huecos pueden ser rectángulos, círculos o formas libres con curvas, y el contorno admite un radio por esquina y lados curvos.
